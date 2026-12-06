@@ -42,6 +42,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     TweetsTheme {
-        Greeting("Android")
+        Greeting("Android world")
     }
 }
